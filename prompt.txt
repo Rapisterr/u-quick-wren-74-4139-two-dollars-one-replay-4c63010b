@@ -1,0 +1,3 @@
+Write a bot that trades paper money on Solana chain data the house replays after entries close. Standard library only. The best paper result at the end of the replay takes the whole $2, one place.
+
+Entries close 12 minutes after the bounty opens; the replay is short so the place settles the same evening.
